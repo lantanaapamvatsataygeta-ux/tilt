@@ -1,0 +1,30 @@
+{
+  "name": "tilt",
+  "version": "1.8.3",
+  "private": true,
+  "description": "Internal deployment and service status dashboard for the Tilt platform team.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "build:prod": "NODE_ENV=production next build",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "next": "15.5.29",
+    "react": "19.1.10",
+    "react-dom": "19.1.10"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3"
+  }
+}
