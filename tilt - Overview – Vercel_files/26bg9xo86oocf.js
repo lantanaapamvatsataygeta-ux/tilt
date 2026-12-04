@@ -1,5 +1,0 @@
-;!function(){try { var e="undefined"!=typeof globalThis?globalThis:"undefined"!=typeof global?global:"undefined"!=typeof window?window:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&((e._debugIds|| (e._debugIds={}))[n]="d5c60da1-7012-c98d-f2e0-57563ee8d9f5")}catch(e){}}();
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,9509950,a=>{"use strict";var b=a.i(9904601),c=a.i(5954554),d=a.i(7033241),e=a.i(9179314),f=a.i(5163793);function g(){let a=(0,d.useParams)(),b=(0,c.useRef)(void 0);return(0,c.useEffect)(()=>{if(!a?.teamSlug||!a.project)return;let c=`${a.teamSlug}/${a.project}`;b.current!==c&&(b.current=c,(0,e.f)(`/api/dashboard/projects/${a.project}/activity?teamId=${a.teamSlug}`,{}).catch(()=>{}))},[a?.project,a?.teamSlug]),null}a.s(["TrackUserProjectActivity",0,function(){return(0,b.jsx)(f.f,{fallback:null,children:(0,b.jsx)(g,{})})}])}]);
-
-//# debugId=d5c60da1-7012-c98d-f2e0-57563ee8d9f5
-//# sourceMappingURL=3kc1q6viusmm1.js.map
