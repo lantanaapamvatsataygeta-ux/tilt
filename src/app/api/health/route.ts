@@ -5,10 +5,9 @@ export const dynamic = "force-dynamic";
 export async function GET() {
   return NextResponse.json(
     {
-      status: "ok",
-      nodeVersion: process.version,
-      environment: process.env.NODE_ENV,
-      timestamp: new Date().toISOString(),
+      ok: true,
+      runtime: process.version,
+      envLabel: process.env.APP_ENV_LABEL || "unset",
     },
     {
       status: 200,
