@@ -1,7 +1,5 @@
 {
-  "framework": "nextjs",
-  "buildCommand": "npm run build",
-  "routes": [
-    { "src": "/(.*)", "dest": "/app/shell" }
-  ]
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build:legacy",
+  "outputDirectory": ".next"
 }

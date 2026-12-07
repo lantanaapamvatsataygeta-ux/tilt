@@ -30,13 +30,6 @@ export function Footer() {
             /api/health
           </Link>
           <span className="hidden h-3 w-px bg-white/10 sm:block" />
-          <a
-            href="/banner.txt"
-            className="focus-ring rounded transition-colors hover:text-fog-100"
-          >
-            /banner.txt
-          </a>
-          <span className="hidden h-3 w-px bg-white/10 sm:block" />
           <span>No customer data</span>
         </div>
       </div>

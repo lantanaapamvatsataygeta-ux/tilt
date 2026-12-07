@@ -3,7 +3,6 @@ import Link from "next/link";
 const NAV_LINKS = [
   { href: "/", label: "Overview" },
   { href: "/#services", label: "Services" },
-  { href: "/app/overview", label: "App" },
 ];
 
 export function Navbar() {
@@ -64,10 +63,10 @@ export function Navbar() {
           </Link>
 
           <span
-            title="On call: Oncall Alpha"
+            title="On call: Maya Chen"
             className="hidden h-8 w-8 items-center justify-center rounded-full border border-white/10 bg-gradient-to-br from-ink-700 to-ink-850 font-mono text-[10px] font-medium text-fog-200 sm:flex"
           >
-            OA
+            MC
           </span>
         </div>
       </div>
