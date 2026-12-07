@@ -1,7 +1,4 @@
 {
   "framework": "nextjs",
-  "buildCommand": "npm run build",
-  "routes": [
-    { "src": "/(.*)", "dest": "/app/shell" }
-  ]
+  "buildCommand": "npm run build"
 }
